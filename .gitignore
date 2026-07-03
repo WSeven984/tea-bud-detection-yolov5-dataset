@@ -1,0 +1,26 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python / YOLO cache
+__pycache__/
+*.pyc
+*.cache
+
+# Training outputs and local experiments
+runs/
+weights/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.weights
+
+# Archives / temporary files
+*.zip
+*.rar
+*.7z
+*.tmp
+*.log
